@@ -14,7 +14,7 @@
 
 - Answers natural-language questions about KSA PDPL articles in **English or Saudi dialect**.
 - Defaults to the *Personal Data Protection Law* document when an article is referenced without context.
-- Cites article text verbatim when asked and suggests relevant follow-up questions.
+- Explains articles and suggests relevant follow-up questions. Answers come from the model's general knowledge, not from the law's text, so quotes and article numbers can be wrong: check them against the official PDPL before relying on them.
 - Maintains conversation continuity across turns using the OpenAI Responses API (`previous_response_id`).
 - Exports the chat transcript to a `.txt` file for record-keeping.
 
